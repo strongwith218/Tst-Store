@@ -1,0 +1,146 @@
+export default function CobraDesignWebsite() { const groups = [ { name: "جروب شحن", link: "https://chat.whatsapp.com/FZYCOLn1Vmh0nBLTHENNGW?mode=gi_t", }, { name: "جروب بيع حسابات", link: "https://chat.whatsapp.com/G3p26GM6hAIFPtSVLXomkR?mode=gi_t", }, { name: "جروب مسابقات اوكتان", link: "https://chat.whatsapp.com/DxCzpo7XBhoAJcWYhy5xjC", }, { name: "جروب شات", link: "https://chat.whatsapp.com/DzaxhFKXH7kDZtFZabPW43?mode=gi", }, ];
+
+return ( <div className="min-h-screen bg-black text-white overflow-hidden relative scroll-smooth"> {/* Background */} <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(120,0,0,0.25),transparent_35%),radial-gradient(circle_at_bottom_left,_rgba(160,0,0,0.18),transparent_35%)]" />
+
+<div className="absolute inset-0 opacity-20 animate-pulse bg-[linear-gradient(130deg,transparent,rgba(255,0,0,0.08),transparent)]" />
+
+  {/* Header */}
+  <header className="sticky top-0 z-50 backdrop-blur-md bg-black/35 border-b border-red-900/30">
+    <div className="max-w-5xl mx-auto px-6 py-5 flex items-center justify-center">
+      <div className="text-center animate-fadeIn">
+        <h1 className="text-4xl md:text-6xl font-black tracking-[4px] text-white drop-shadow-[0_0_18px_rgba(255,0,0,0.35)]">
+          COBRA <span className="text-red-700">design</span>
+        </h1>
+        <p className="mt-2 text-sm md:text-lg text-zinc-300 tracking-[2px]">
+          كوبرا ديزاين
+        </p>
+      </div>
+    </div>
+  </header>
+
+  {/* Hero */}
+  <section className="relative max-w-6xl mx-auto px-6 pt-16 pb-10">
+    <div className="grid lg:grid-cols-2 gap-12 items-center">
+      {/* Left */}
+      <div className="animate-[fadeIn_1s_ease]">
+        <div className="inline-flex items-center gap-2 border border-red-800/50 bg-red-950/20 px-4 py-2 rounded-full mb-6 shadow-[0_0_20px_rgba(255,0,0,0.12)]">
+          <div className="w-2 h-2 rounded-full bg-red-600 animate-ping" />
+          <span className="text-sm text-zinc-300">Modern Creative Community</span>
+        </div>
+
+        <h2 className="text-4xl md:text-6xl font-extrabold leading-tight">
+          تصميم عصري
+          <span className="block text-red-700 drop-shadow-[0_0_15px_rgba(255,0,0,0.35)]">
+            بسرعة وفخامة
+          </span>
+        </h2>
+
+        <p className="mt-6 text-zinc-400 leading-8 text-lg max-w-xl">
+          انضم إلى جروبات COBRA design واستمتع بعالم من التصميمات، الشحن،
+          بيع الحسابات والمسابقات داخل واجهة حديثة وأنيقة.
+        </p>
+      </div>
+
+      {/* Right Image */}
+      <div className="relative flex justify-center animate-[slideUp_1.2s_ease]">
+        <div className="absolute inset-0 bg-red-700/20 blur-3xl rounded-full" />
+
+        <img
+          src="/mnt/data/file_0000000094e471fd92f5020ffeece42e"
+          alt="COBRA"
+          className="relative w-full max-w-md rounded-[30px] border border-red-900/50 shadow-[0_0_45px_rgba(255,0,0,0.22)] object-cover hover:scale-[1.02] transition-all duration-500"
+        />
+      </div>
+    </div>
+  </section>
+
+  {/* Groups */}
+  <section className="max-w-4xl mx-auto px-6 py-10">
+    <div className="mb-10 text-center animate-[fadeIn_1.4s_ease]">
+      <h3 className="text-3xl md:text-4xl font-bold text-white">
+        WhatsApp Groups
+      </h3>
+      <div className="w-28 h-[2px] bg-red-700 mx-auto mt-4" />
+    </div>
+
+    <div className="space-y-6">
+      {groups.map((group, index) => (
+        <a
+          key={index}
+          href={group.link}
+          target="_blank"
+          className="group block bg-zinc-950/90 border border-red-900/40 rounded-3xl p-6 hover:scale-[1.02] transition-all duration-500 hover:border-red-700 hover:shadow-[0_0_35px_rgba(255,0,0,0.25)] animate-[slideUp_0.8s_ease]"
+        >
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-4">
+              <div className="w-14 h-14 rounded-2xl bg-green-600 flex items-center justify-center text-2xl shadow-lg">
+                💬
+              </div>
+
+              <div>
+                <h4 className="text-xl md:text-2xl font-semibold text-white group-hover:text-red-400 transition-all duration-300">
+                  {group.name}
+                </h4>
+                <p className="text-zinc-500 text-sm mt-1">
+                  اضغط للدخول إلى الجروب
+                </p>
+              </div>
+            </div>
+
+            <div className="text-3xl text-red-700 group-hover:translate-x-1 transition-all duration-300">
+              →
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {/* Floating WhatsApp */}
+  <a
+    href="https://wa.me/201050562133"
+    target="_blank"
+    className="fixed bottom-6 left-6 z-50 w-16 h-16 rounded-full bg-green-500 flex items-center justify-center text-3xl shadow-[0_0_30px_rgba(0,255,100,0.35)] animate-bounce hover:scale-110 transition-all duration-300"
+  >
+    💬
+  </a>
+
+  {/* Footer */}
+  <footer className="mt-20 border-t border-red-900/40 py-8 text-center text-zinc-400 text-sm bg-black/40 backdrop-blur-sm">
+    © COBRA design - All Rights Reserved
+  </footer>
+
+  <style>{`
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #000;
+    }
+  `}</style>
+</div>
+
+); }
